@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#800020"/>
+      <stop offset="100%" stop-color="#14070D"/>
+    </radialGradient>
+    <linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A06A"/>
+      <stop offset="100%" stop-color="#800020"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="472" rx="12" fill="none" stroke="#C9A06A" stroke-opacity="0.28" stroke-width="1.2"/>
+  
+        <path d="M400 310 C400 310 310 245 310 185 C310 150 338 128 368 128 C386 128 396 138 400 148 C404 138 414 128 432 128 C462 128 490 150 490 185 C490 245 400 310 400 310 Z" fill="url(#rg)" opacity="0.85"/>
+        <path d="M330 220 C330 220 285 186 285 154 C285 135 300 123 316 123 C326 123 330 129 330 129" stroke="#C9A06A" stroke-width="1.5" fill="none" opacity="0.6"/>
+        
+  <text x="400" y="395" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#F5EDEB" letter-spacing="2">Coffee &amp; Laughs</text>
+  <text x="400" y="432" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#C9A06A" letter-spacing="4">REPLACE WITH YOUR PHOTO</text>
+</svg>

@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: love-story-birthday-website
+    runtime: static
+    staticPublishPath: .

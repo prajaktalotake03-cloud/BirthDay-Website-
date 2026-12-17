@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#3E0618"/>
+      <stop offset="100%" stop-color="#0A060B"/>
+    </radialGradient>
+    <linearGradient id="rg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C9A06A"/>
+      <stop offset="100%" stop-color="#800020"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect x="24" y="24" width="752" height="472" rx="12" fill="none" stroke="#C9A06A" stroke-opacity="0.28" stroke-width="1.2"/>
+  
+        <polyline points="210,250 300,170 400,200 490,140 590,220" fill="none" stroke="#C9A06A" stroke-width="1.4" opacity="0.7"/>
+        <circle cx="210" cy="250" r="4" fill="#F5EDEB"/><circle cx="300" cy="170" r="5" fill="#C9A06A"/>
+        <circle cx="400" cy="200" r="6" fill="#F5EDEB"/><circle cx="490" cy="140" r="5" fill="#C9A06A"/>
+        <circle cx="590" cy="220" r="4" fill="#F5EDEB"/>
+        
+  <text x="400" y="395" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#F5EDEB" letter-spacing="2">Late Night Talks</text>
+  <text x="400" y="432" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#C9A06A" letter-spacing="4">REPLACE WITH YOUR PHOTO</text>
+</svg>
